@@ -2,7 +2,8 @@
 name = "atrium_mail"
 icon_path = "assets/logo.svg"
 label = "Shared inbox"
-version = "0.1.0"
+version = "0.1.1"
+aether = ">=0.0.1, <=1.0.0"
 description = "Shared inboxes: mail to a company address becomes a conversation a team answers together."
 long_description = """
 Shared inboxes for Atrium. Mail to inbox@<mail domain> (or inbox+sales@... for a box with the tag "sales") becomes a

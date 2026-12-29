@@ -2,7 +2,8 @@
 name = "atrium_planner"
 icon_path = "assets/logo.svg"
 label = "Planner"
-version = "0.2.0"
+version = "0.2.1"
+aether = ">=0.0.1, <=1.0.0"
 description = "Plans with boards, tasks, assignment, due dates, checklists, repeating tasks and reminders."
 long_description = """
 A planner for Atrium. A plan belongs to its members and is a board of buckets; tasks move between buckets by drag and

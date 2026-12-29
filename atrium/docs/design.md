@@ -3,6 +3,13 @@
 The entry to the Atrium workspace. It has no data of its own: one page, `/atrium`, with a heading carrying the logo and
 tiles that lead to the modules.
 
+## Purpose, dependencies, data
+
+- **Dependencies:** none. **Capabilities:** none. **Models:** none. **Roles:** none: anyone who can open the Atrium workspace sees the home page.
+- **Files:** `pages/home.xml` (the one page, route `/atrium`), `main.rhai` (a `ping` function only, so the plugin has a script to load), `assets/` (the logo).
+- **Events and schedule:** none.
+- **Boundaries:** it links to the modules; it does not read their data or show counts.
+
 ## Why a plugin of its own
 
 The Apps launcher makes the member of a workspace with the shortest plugin name the *host* of the workspace folder, and

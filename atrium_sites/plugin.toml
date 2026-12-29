@@ -2,7 +2,8 @@
 name = "atrium_sites"
 icon_path = "assets/logo.svg"
 label = "Sites"
-version = "0.1.0"
+version = "0.1.1"
+aether = ">=0.0.1, <=1.0.0"
 description = "Start pages for teams, departments and the organization, with news and links to what each uses."
 long_description = """
 Sites for Atrium. A site is a start page for a team, a department or everyone: some words in Markdown, the latest news

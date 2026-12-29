@@ -2,7 +2,8 @@
 name = "atrium_forms"
 icon_path = "assets/logo.svg"
 label = "Forms"
-version = "0.1.2"
+version = "0.1.3"
+aether = ">=0.0.1, <=1.0.0"
 description = "Surveys and sign-up sheets with nine kinds of question, anonymous or named answers, results and CSV export."
 long_description = """
 Forms for Atrium. Anyone can build a form with questions (text, paragraph, choose one, choose several, dropdown,

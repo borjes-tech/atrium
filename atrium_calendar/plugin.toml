@@ -2,7 +2,8 @@
 name = "atrium_calendar"
 icon_path = "assets/logo.svg"
 label = "Calendar"
-version = "0.4.1"
+version = "0.4.2"
+aether = ">=0.0.1, <=1.0.0"
 description = "Shared calendars with events that repeat, invitations and answers, availability, and iCalendar files."
 long_description = """
 A calendar for Atrium. Everyone has a calendar of their own and can make shared ones with owners, editors and viewers.

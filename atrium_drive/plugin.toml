@@ -2,7 +2,8 @@
 name = "atrium_drive"
 icon_path = "assets/logo.svg"
 label = "Drive"
-version = "0.3.0"
+version = "0.3.1"
+aether = ">=0.0.1, <=1.0.0"
 description = "Files and folders with sharing, versions and a trash."
 long_description = """
 A drive for Atrium. Files live in folders; each file keeps every version it has had, can be shared with people or with the

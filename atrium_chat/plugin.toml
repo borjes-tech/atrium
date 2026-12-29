@@ -2,7 +2,8 @@
 name = "atrium_chat"
 icon_path = "assets/logo.svg"
 label = "Chat"
-version = "0.4.0"
+version = "0.5.0"
+aether = ">=0.0.1, <=1.0.0"
 description = "Teams, channels, group and direct chats with threads, unread counts, presence and typing, updated live."
 long_description = """
 Team chat for Atrium. A channel is a board of posts (a subject and a body, with its replies under it, like a team workspace); groups and direct messages are a stream of messages. Channels are public channels (anyone may read and join), private channels, group chats and
@@ -87,3 +88,10 @@ version = "0.1"
 [plugin.meta]
 kind = "addon"
 workspace = "atrium"
+
+# Offered to somebody starting a business ("What do you need?").
+[setup]
+offered = true
+label = "Team chat"
+words = "Channels, groups and direct messages"
+icon = "assets/setup.svg"

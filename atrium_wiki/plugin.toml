@@ -2,7 +2,8 @@
 name = "atrium_wiki"
 icon_path = "assets/logo.svg"
 label = "Wiki"
-version = "0.1.1"
+version = "0.1.2"
+aether = ">=0.0.1, <=1.0.0"
 description = "Spaces of linked Markdown pages with history, comments and search."
 long_description = """
 A wiki for Atrium. A space belongs to its people (owners, editors and readers) and can be opened for reading to the

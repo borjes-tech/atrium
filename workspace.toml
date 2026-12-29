@@ -1,7 +1,7 @@
 [workspace]
 name = "atrium"
 label = "Atrium"
-version = "0.1.0"
+version = "0.2.0"
 description = "Open-source workplace suite: files, planning, calendar, chat, knowledge and intranet sites."
 long_description = """
 Atrium addons for Aether, the open-source counterpart of a workplace suite. Planned modules: drive, planner,

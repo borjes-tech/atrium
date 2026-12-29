@@ -2,7 +2,8 @@
 name = "atrium"
 icon_path = "assets/logo.svg"
 label = "Atrium"
-version = "0.1.0"
+version = "0.1.1"
+aether = ">=0.0.1, <=1.0.0"
 description = "The home page of Atrium: one place to reach chat, files, planning, calendar and knowledge."
 long_description = """
 The entry to the Atrium workspace. Its name is the shortest of the workspace, so the Apps launcher makes it the host of

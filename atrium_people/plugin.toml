@@ -2,7 +2,8 @@
 name = "atrium_people"
 icon_path = "assets/logo.svg"
 label = "People"
-version = "0.2.0"
+version = "0.2.1"
+aether = ">=0.0.1, <=1.0.0"
 description = "A directory of the people in the organization, with profiles and an org chart."
 long_description = """
 A directory for Atrium. Everyone who can sign in is listed; each person can fill in a profile (job title, department, who

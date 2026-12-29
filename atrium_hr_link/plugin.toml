@@ -2,7 +2,8 @@
 name = "atrium_hr_link"
 icon_path = "assets/logo.svg"
 label = "Atrium and HR"
-version = "0.4.0"
+version = "0.4.1"
+aether = ">=0.0.1, <=1.0.0"
 description = "Keeps Atrium in step with HR: a chat channel for each department, and the directory profiles of the people."
 long_description = """
 Optional link between the HR plugins and Atrium. Every department gets a channel in the team "Departments", and

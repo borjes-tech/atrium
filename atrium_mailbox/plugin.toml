@@ -2,7 +2,8 @@
 name = "atrium_mailbox"
 icon_path = "assets/logo.svg"
 label = "Mailbox"
-version = "0.3.0"
+version = "0.3.1"
+aether = ">=0.0.1, <=1.0.0"
 description = "Your own mail, read and written in Atrium, from your account on the organization's mail server."
 long_description = """
 A personal mailbox for Atrium. Each person connects their own login once (the password is kept by the kernel, encrypted,

@@ -72,6 +72,6 @@ for user in bob cy; do
 done
 a --seed >/dev/null
 # The bridge switches (jitsi, collabora, jmap, smtp) need a developer account
-a --grant-developer --username owner >/dev/null
+a --grant-super-user --username owner >/dev/null
 
 echo "Ready. Start the server with ./serve.sh, then run the *_e2e.py scripts."

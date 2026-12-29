@@ -2,7 +2,8 @@
 name = "atrium_booking"
 icon_path = "assets/logo.svg"
 label = "Booking"
-version = "0.2.0"
+version = "0.2.1"
+aether = ">=0.0.1, <=1.0.0"
 description = "Offer time for others to book: meeting types, weekly hours, free slots read from the calendar."
 long_description = """
 Booking for Atrium. A person offers a kind of meeting (its length, the days and hours it can be booked, a break

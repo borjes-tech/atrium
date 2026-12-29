@@ -2,7 +2,8 @@
 name = "atrium_meet"
 icon_path = "assets/logo.svg"
 label = "Meetings"
-version = "0.3.1"
+version = "0.3.2"
+aether = ">=0.0.1, <=1.0.0"
 description = "Video meetings: start one at once or plan one, invite colleagues, join with one button."
 long_description = """
 Meetings for Atrium. Anyone can start a meeting now or plan one for later and invite colleagues, who are told. Joining

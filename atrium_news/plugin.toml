@@ -2,7 +2,8 @@
 name = "atrium_news"
 icon_path = "assets/logo.svg"
 label = "News"
-version = "0.1.1"
+version = "0.1.2"
+aether = ">=0.0.1, <=1.0.0"
 description = "Company news: posts by chosen authors, pinned at the top, with comments, likes and read counts."
 long_description = """
 News for Atrium. Administrators choose who may write; authors keep drafts, publish a post (everyone is told), pin it
